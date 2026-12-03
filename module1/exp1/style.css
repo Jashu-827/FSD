@@ -1,0 +1,116 @@
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef2f7;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+header p {
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* Center the form using Flexbox */
+main {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+form {
+  background-color: white;
+  width: 100%;
+  max-width: 450px;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+form h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #1e3a8a;
+}
+
+button {
+  margin-top: 18px;
+  padding: 10px 20px;
+  background-color: #1e3a8a;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #152c6b;
+}
+
+.reset {
+  background-color: #777;
+  margin-left: 8px;
+}
+
+#message {
+  margin-top: 15px;
+  font-weight: bold;
+  color: green;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+}
+
+/* Responsive design: small screens (mobiles) */
+@media (max-width: 480px) {
+  form {
+    padding: 15px;
+  }
+
+  button {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .reset {
+    margin-top: 10px;
+  }
+}

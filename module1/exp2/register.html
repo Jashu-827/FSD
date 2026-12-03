@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JEE Mock Test - Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>JEE Mains Mock Test Registration</h2>
+
+    <form id="regForm" onsubmit="return validateForm()">
+
+      <label>Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name">
+      <span class="error" id="nameError"></span>
+
+      <label>Email</label>
+      <input type="text" id="email" placeholder="Enter your email">
+      <span class="error" id="emailError"></span>
+
+      <label>Mobile Number</label>
+      <input type="text" id="mobile" placeholder="10 digit number">
+      <span class="error" id="mobileError"></span>
+
+      <label>Intermediate Year</label>
+      <select id="year">
+        <option value="">-- Select --</option>
+        <option value="1">1st Year (+1)</option>
+        <option value="2">2nd Year (+2)</option>
+      </select>
+      <span class="error" id="yearError"></span>
+
+      <label>Password</label>
+      <input type="password" id="password" placeholder="Enter password" onkeyup="checkStrength()">
+      <span id="strength"></span><br>
+      <span class="error" id="passwordError"></span>
+
+      <label>Confirm Password</label>
+      <input type="password" id="confirm" placeholder="Re-enter password">
+      <span class="error" id="confirmError"></span>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

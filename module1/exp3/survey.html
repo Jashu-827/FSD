@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JEE Mock Test - Survey</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>JEE Mains Mock Test Survey</h2>
+
+    <form id="surveyForm" onsubmit="return saveSurvey()">
+
+      <label>Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name">
+
+      <label>Intermediate Year</label>
+      <select id="year">
+        <option value="">-- Select --</option>
+        <option value="1st Year (+1)">1st Year (+1)</option>
+        <option value="2nd Year (+2)">2nd Year (+2)</option>
+      </select>
+
+      <label>Weak Subjects</label>
+      <div class="options">
+        <input type="checkbox" name="weak" value="Physics"> Physics
+        <input type="checkbox" name="weak" value="Chemistry"> Chemistry
+        <input type="checkbox" name="weak" value="Mathematics"> Mathematics
+      </div>
+
+      <label>Preferred Mock Test Type</label>
+      <select id="testType">
+        <option value="">-- Select --</option>
+        <option value="Full Length Test">Full Length Test</option>
+        <option value="Subject Wise Test">Subject Wise Test</option>
+        <option value="Chapter Wise Test">Chapter Wise Test</option>
+      </select>
+
+      <label>Difficulty of Mock Tests</label>
+      <div class="options">
+        <input type="radio" name="difficulty" value="Easy"> Easy
+        <input type="radio" name="difficulty" value="Moderate"> Moderate
+        <input type="radio" name="difficulty" value="Hard"> Hard
+      </div>
+
+      <label>Mock Tests Wanted Per Week: <span id="rangeValue">3</span></label>
+      <input type="range" id="testsPerWeek" min="1" max="7" value="3" oninput="showRange()">
+
+      <label>Suggestions</label>
+      <textarea id="suggestions" rows="3" placeholder="Write your suggestions"></textarea>
+
+      <span class="error" id="msg"></span>
+
+      <button type="submit">Submit Survey</button>
+    </form>
+
+    <h3>Stored Survey Data (JSON)</h3>
+    <pre id="output"></pre>
+
+    <button type="button" onclick="downloadJSON()">Download JSON</button>
+    <button type="button" class="clear" onclick="clearData()">Clear Data</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
